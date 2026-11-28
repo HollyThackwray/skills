@@ -17,7 +17,7 @@ A personal skill hides a workspace skill with the same name, so each skill has o
 | Item | Home, in every Amp account |
 | --- | --- |
 | `copy`, `ui-sh`, `sharpen-gate` plugin | Personal |
-| `interview`, `sync-docs`, `code-simplifier`, `review`, `eval-guidance`, `ui` | Workspace |
+| `interview`, `sync-docs`, `code-simplifier`, `review`, `eval-guidance`, `ui`, `motion` | Workspace |
 
 `ui-sh` also needs the ui.sh remote MCP server in each account, with Bearer auth from a personal `UISH_TOKEN` secret. Without it, `ui` works on its own.
 
