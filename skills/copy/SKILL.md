@@ -1,6 +1,6 @@
 ---
 name: copy
-description: "Writes and sharpens written output in the user's voice: docs, READMEs, guidelines, site and product copy, commit messages, pull request descriptions, mails, posts and announcements. Never for chat replies to the user. Personal mode writes in his first person (blog, LinkedIn and X posts, mail in his name). Write mode builds product, launch and feature pages in Apple's style. Sharpen mode diagnoses and fixes AI patterns in any draft while keeping the writer's voice. Also runs a self-check on copy the agent wrote itself. Triggers on 'write a post', 'schrijf een post', 'LinkedIn post', 'write this as me', 'mail in mijn naam', 'sharpen', 'make this less AI', 'review this text', 'wat vind je van deze tekst', 'write copy for', 'landing page copy', 'tagline', 'schrijf de copy', and before writing a README, doc, commit message or pull request description."
+description: "Writes and sharpens written output in the user's voice: docs, READMEs, guidelines, site and product copy, commit messages, pull request descriptions, mails, posts and announcements. Never for chat replies to the user. Personal mode writes in the user's first person (LinkedIn posts, mail and blog posts in their name). Write mode builds product, launch and feature pages in Apple's style. Sharpen mode diagnoses and fixes AI patterns in any draft while keeping the writer's voice. Also runs a self-check on copy the agent wrote itself. Triggers on 'write a post', 'schrijf een post', 'LinkedIn post', 'write this as me', 'mail in mijn naam', 'sharpen', 'make this less AI', 'review this text', 'wat vind je van deze tekst', 'write copy for', 'landing page copy', 'tagline', 'schrijf de copy', and before writing a README, doc, commit message or pull request description."
 ---
 
 # Copy
@@ -47,7 +47,7 @@ Rules for picking:
 ## Rules for every mode
 
 - **Never invent.** No made-up specs, numbers, customers, quotes or sources. Mark the gap `[WIP: ...]` or ask.
-- **His own moves.** In personal mode, and when sharpening a draft the user wrote, `personal.md` decides which of their moves stay where `patterns.md` would flag them.
+- **Their own moves.** In personal mode, and when sharpening a draft the user wrote, `personal.md` decides which of their moves stay where `patterns.md` would flag them.
 - **Word-level rules** (banned vocabulary, dashes, number and currency format, quote style) are in `rules.md`. Read it before any written output, in every mode. A project's own guideline beats it where they disagree.
 - **Headlines on product pages get two exceptions** to `patterns.md`: fragments, and a pair of two true facts ('More range. Less weight.'). They're defined at the top of `patterns.md` and hold in every mode, self-check included. Body copy gets no exceptions.
 - **Run `eval.md`** over anything you return.
